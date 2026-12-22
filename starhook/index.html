@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starhook · Degenerate Games</title>
+<meta name="description" content="Starhook: hook a planet, fling higher. A one-thumb pixel space arcade for iPhone.">
+<meta property="og:title" content="Starhook">
+<meta property="og:description" content="Starhook: one-thumb pixel space arcade for iPhone.">
+<meta property="og:image" content="https://degenerategames.com/assets/starhook-icon.png">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.game .icon{width:112px;height:112px;image-rendering:pixelated;display:block;margin-bottom:22px;box-shadow:6px 6px 0 var(--plum)}
+.tag{display:inline-block;font:9px/1 "PS2P",monospace;color:var(--bg);background:var(--cyan);padding:7px 8px;margin-bottom:14px}
+h1{font:34px/1.25 "PS2P",monospace;color:var(--gold);text-shadow:4px 4px 0 var(--plum);margin:0 0 14px}
+.sub{font-size:22px;margin:0 0 10px;color:var(--ink)}
+.desc{margin:0 0 26px;max-width:28em;color:var(--dim)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.soon{font:10px/1.5 "PS2P",monospace;color:var(--orange)}
+.shots{display:flex;gap:14px}
+.shots img{width:170px;height:auto;image-rendering:pixelated;border:5px solid #000;box-shadow:6px 6px 0 var(--plum);display:block}
+.shots img:nth-child(2){transform:translateY(28px)}
+.shots img:nth-child(3){transform:translateY(-14px)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:72px 0 0;padding:0;list-style:none}
+.feat li{background:var(--panel);padding:16px 18px;box-shadow:inset 6px 0 0 var(--cyan)}
+.feat b{display:block;font:11px/1.5 "PS2P",monospace;color:var(--gold);margin-bottom:6px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.shots img{width:30vw;max-width:170px}.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){h1{font-size:24px}.mark{font-size:11px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="mark" href="/">DEGENERATE<b>_</b>GAMES</a>
+  <nav class="nav"><a href="/starhook/support/">Support</a><a href="/starhook/privacy/">Privacy</a></nav>
+</div></header>
+<div class="dither"></div>
+<main class="wrap">
+  <section class="hero game" id="starhook">
+    <div>
+      <img class="icon" src="/assets/starhook-icon.png" width="112" height="112" alt="Starhook app icon">
+      <span class="tag">iPhone</span>
+      <h1>Starhook</h1>
+      <p class="sub">Hook a planet. Fling higher.</p>
+      <p class="desc">Swing around planets and let go at the right moment. Hit hyperspeed, grab power-ups and climb higher than your last run.</p>
+      <div class="cta">
+        <a class="btn" href="https://apps.apple.com/app/id6848690978">Get it on the App Store</a>
+        <span class="soon">Coming soon</span>
+      </div>
+    </div>
+    <div class="shots" aria-label="Screenshots">
+      <img src="/assets/starhook-01.png" width="402" height="874" alt="Ship swinging around a planet">
+      <img src="/assets/starhook-03.png" width="402" height="874" alt="Catching a planet on the way down">
+      <img src="/assets/starhook-04.png" width="402" height="874" alt="Ship breaking apart at critical speed">
+    </div>
+  </section>
+  <ul class="feat">
+    <li><b>One thumb</b>Hold to hook, let go to fling.</li>
+    <li><b>Go again</b>Upgrades, trophies, unlockable ships.</li>
+    <li><b>No forced ads</b>Optional videos only.</li>
+  </ul>
+</main>
+<footer>
+  <span>&copy; 2026 Degenerate Games</span>
+  <a href="mailto:degen.games.studio@gmail.com">degen.games.studio@gmail.com</a>
+</footer>
+</body>
+</html>

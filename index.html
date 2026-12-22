@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degenerate Games</title>
+<meta name="description" content="Games by Degenerate Games.">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+h1{font:13px/1.5 "PS2P",monospace;color:var(--cyan);margin:0 0 22px}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{display:flex;gap:16px;align-items:center;padding:16px;background:var(--panel);text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 3px var(--navy),6px 6px 0 var(--plum)}
+.card:hover{box-shadow:inset 0 0 0 3px var(--gold),6px 6px 0 var(--plum)}
+.card:active{transform:translate(4px,4px);box-shadow:inset 0 0 0 3px var(--gold),2px 2px 0 var(--plum)}
+.card img{width:72px;height:72px;image-rendering:pixelated;flex:none}
+.card b{display:block;font:14px/1.4 "PS2P",monospace;color:var(--gold);margin-bottom:6px}
+.card span{color:var(--dim);font-size:16px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="mark" href="/">DEGENERATE<b>_</b>GAMES</a>
+</div></header>
+<div class="dither"></div>
+<main class="wrap">
+  <h1>Projects</h1>
+  <ul class="list">
+    <li><a class="card" href="/starhook/">
+      <img src="/assets/starhook-icon.png" width="72" height="72" alt="">
+      <div><b>Starhook</b><span>Pixel space arcade · iPhone</span></div>
+    </a></li>
+  </ul>
+</main>
+<footer>
+  <span>&copy; 2026 Degenerate Games</span>
+  <a href="mailto:degen.games.studio@gmail.com">degen.games.studio@gmail.com</a>
+</footer>
+</body>
+</html>
